@@ -1,0 +1,14 @@
+# personal settings and learned words
+RasKlad.ini
+exceptions.txt
+debug.on
+debug.log
+
+# test outputs
+tests/*.txt
+tests/*.backup
+
+# build/test leftovers
+sac-test/*.exe
+sac-test/*.txt
+*.lnk
