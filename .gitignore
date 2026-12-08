@@ -12,3 +12,7 @@ tests/*.backup
 sac-test/*.exe
 sac-test/*.txt
 *.lnk
+
+# Личные рабочие файлы (остаются только на компьютере)
+sac-test/
+docs/
